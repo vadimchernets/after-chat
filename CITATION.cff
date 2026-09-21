@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper it accompanies."
+title: "After Chat: teaching code for orchestration, provenance, correlated evidence, measurement and safety"
+version: 1.0.0
+date-released: 2026-09-21
+license: MIT
+repository-code: "https://github.com/vadimchernets/after-chat"
+authors:
+  - family-names: Chernets
+    given-names: Vadym
+    orcid: "https://orcid.org/0009-0007-4845-3163"
+preferred-citation:
+  type: article
+  title: "After Chat: The Three Transitions Between Non-Programmers and Agentic AI"
+  authors:
+    - family-names: Chernets
+      given-names: Vadym
+  year: 2026

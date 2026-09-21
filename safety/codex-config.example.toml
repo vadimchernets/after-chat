@@ -1,0 +1,10 @@
+# Folder-scoped, per-run form (the policy of this paper): run the agent from the working copy with
+#     codex -C <folder> -s workspace-write -a on-request
+# The same values in ~/.codex/config.toml apply to every run on the machine.
+# The agent may write only inside the working folder, has no network by default,
+# and asks before anything outside those limits.
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = false

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/after-chat/crossing-record.schema.json",
+  "title": "CrossingRecord",
+  "description": "One person's attempt at one transition of the four-level model. Companion to crossings.py, which accepts exactly what this schema accepts and adds the rules the schema cannot express (installation is not a crossing; a stop needs the person's own words; help needs a description; a skip is recorded exactly; a level-4 crossing names at least two tools asked and answered). MIT licence.",
+  "type": "object",
+  "required": ["record_id", "person", "level_from", "level_to", "materials_sent", "completed", "assisted"],
+  "properties": {
+    "record_id": {"type": "string"},
+    "person": {"type": "string", "pattern": "^P[0-9]+$", "description": "Pseudonymous label such as P07. Never a name."},
+    "level_from": {"enum": ["chat", "safe_agentic_environment", "agent_on_own_computer", "orchestrated_work"]},
+    "level_to": {"enum": ["chat", "safe_agentic_environment", "agent_on_own_computer", "orchestrated_work"]},
+    "skipped": {"type": "array", "items": {"enum": ["safe_agentic_environment", "agent_on_own_computer"]},
+                "description": "Exactly the levels passed over when the move spans more than one level. A skip is allowed and never silent."},
+    "materials_sent": {"type": "string", "format": "date"},
+    "completed": {"type": "boolean"},
+    "assisted": {"type": "boolean"},
+    "intervention": {"type": "string", "description": "Required when assisted is true: what the helper did."},
+    "artefact": {
+      "type": "object",
+      "properties": {
+        "type": {"enum": ["file", "folder", "screenshot", "pasted_output", "none"]},
+        "date": {"type": "string", "format": "date"},
+        "produced_by_agent": {"type": "boolean"},
+        "sha256": {"type": "string", "description": "Hash of the artefact if deposited; never the content."}
+      },
+      "required": ["type"]
+    },
+    "stop_point": {"type": "string", "description": "Required when completed is false: where the attempt stopped."},
+    "stop_reason_own_words": {"type": "string", "description": "Required when completed is false: the person's own words, verbatim."},
+    "stop_reason_code": {"type": "string", "description": "Assigned after collection by a published coding scheme (Appendix A)."},
+    "multi_model": {
+      "type": "object",
+      "description": "For transition 3: the denominator of a council run. A completed level-4 record needs at least two tools in asked and in answered; that they are different model families is for the researcher to verify.",
+      "properties": {
+        "asked": {"type": "array", "items": {"type": "string"}},
+        "answered": {"type": "array", "items": {"type": "string"}},
+        "timed_out": {"type": "array", "items": {"type": "string"}},
+        "diverged": {"type": ["boolean", "null"]},
+        "changed_decision": {"type": ["boolean", "null"]},
+        "coverage_hit": {"type": ["boolean", "null"]}
+      }
+    },
+    "interface_version": {"type": "string", "description": "Optional implementation record: the agent and its version."},
+    "operating_system": {"type": "string", "description": "Optional implementation record."},
+    "network_access": {"type": "boolean", "description": "Optional implementation record: whether the agent had network access."},
+    "permission_mode": {"type": "string", "description": "Optional implementation record: the permission mode in force."},
+    "policy_constraint": {"type": "string", "description": "Optional implementation record: any employer or platform rule that applied."},
+    "acceptance_decision": {"enum": ["accept", "revise", "escalate", "discard"], "description": "Optional: the person's decision from the acceptance record."}
+  },
+  "additionalProperties": false
+}
