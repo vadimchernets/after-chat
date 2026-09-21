@@ -64,6 +64,12 @@ No teaching materials, installation prompts, curricula, learner diagnostics or r
 preregistered research programme (OSF, DOI 10.17605/OSF.IO/X4EGQ) by its design only; this repository contains
 research instruments and generic patterns, not the programme's materials.
 
+## Related
+
+Working Claude Code plugins built on these patterns: [Sidecall](https://github.com/vadimchernets/sidecall) asks the
+agent command-line tools on your computer, and [Roundcall](https://github.com/vadimchernets/roundcall) asks the chat
+sites in your browser.
+
 ## Licence and citation
 
 MIT (see `LICENSE`). Please cite the paper (see `CITATION.cff`). The author develops multi-model orchestration
