@@ -14,7 +14,8 @@ The code teaches generic patterns that already exist in many open-source tools: 
 agent command-line tools, keeping partial answers, showing who said what, estimating how much agreement among
 correlated models is worth, recording level transitions for research, and configuring an agent safely. Python
 standard library only. No API keys: the patterns use the vendors' own command-line tools, signed in with your own
-subscriptions.
+subscriptions. This is independent work, not affiliated with or endorsed by Anthropic, OpenAI, Google, xAI or
+any other maker of the tools it calls.
 
 ## Files
 
