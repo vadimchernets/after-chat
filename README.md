@@ -6,7 +6,7 @@ Companion code for the paper **"After Chat: The Three Transitions Between Non-Pr
 | | |
 |---|---|
 | **Paper, version of record** | SSRN, link added when the record is live |
-| **Paper, archived** | Zenodo, link added when the record is live |
+| **Paper, archived** | [10.5281/zenodo.22943314](https://doi.org/10.5281/zenodo.22943314) |
 | **Paper, full text on GitHub** | [vadimchernets/papers/after-chat](https://github.com/vadimchernets/papers/tree/main/after-chat) |
 | **This code, archived** | Zenodo, link added when the record is live |
 
