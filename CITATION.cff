@@ -4,6 +4,7 @@ title: "After Chat: teaching code for orchestration, provenance, correlated evid
 version: 1.0.0
 date-released: 2026-09-21
 license: MIT
+doi: 10.5281/zenodo.22944451
 repository-code: "https://github.com/vadimchernets/after-chat"
 authors:
   - family-names: Chernets
