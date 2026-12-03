@@ -6,9 +6,7 @@ Companion code for the paper **"After Chat: The Three Transitions Between Non-Pr
 | | |
 |---|---|
 | **Paper, version of record** | [SSRN 7520019](https://ssrn.com/abstract=7520019) · DOI [10.2139/ssrn.7520019](https://doi.org/10.2139/ssrn.7520019) |
-| **Paper, archived** | [10.5281/zenodo.22943313](https://doi.org/10.5281/zenodo.22943313) |
 | **Paper, full text on GitHub** | [vadimchernets/papers/after-chat](https://github.com/vadimchernets/papers/tree/main/after-chat) |
-| **This code, archived** | [10.5281/zenodo.22944451](https://doi.org/10.5281/zenodo.22944451) |
 
 The code teaches generic patterns that already exist in many open-source tools: putting one question to several
 agent command-line tools, keeping partial answers, showing who said what, estimating how much agreement among
